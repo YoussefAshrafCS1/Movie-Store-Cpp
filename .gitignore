@@ -1,0 +1,5 @@
+*.exe
+*.o
+movie_store
+movies.txt
+customers.txt
